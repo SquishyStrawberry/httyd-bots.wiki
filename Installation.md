@@ -18,12 +18,14 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 
 2. `sh install_all.sh`
 
-3. Create a new folder for Cloudjumper (name it whatever you'd like). Copy `config.json` and `standard_modules` from the httyd-bots-master/cloudjumper 
+######Cloudjumper
 
-4. Modify the config.json to your needs
+1. Create a new folder for Cloudjumper (name it whatever you'd like). Copy `config.json` and `standard_modules` from the httyd-bots-master/cloudjumper 
 
-5. `cd` to the new Cloudjumper folder
+2. Modify the config.json to your needs
 
-6. `python3 -m cloudjumper`
+3. `cd` to the new Cloudjumper folder
+
+4. `python3 -m cloudjumper`
 
 Cloudjumper should now be running. 
