@@ -11,7 +11,7 @@ The bots require python3 and a terminal or command prompt to operate.
 #####Installing python3 with Homebrew
 `brew install python3`
 
-#####Installing / Running the bots
+#####Installing and Running the bots
 Once the httyd-bots-master.zip is extracted and the folder is placed in your desired directory,
 
 1. `cd` to the httyd-bots-master folder
@@ -20,7 +20,7 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 
 ######Cloudjumper
 
-1. Create a new folder for Cloudjumper (name it whatever you'd like). Copy `config.json` and `standard_modules` from the httyd-bots-master/cloudjumper 
+1. Create a new folder for Cloudjumper (name it whatever you'd like). Copy `config.json` and `standard_modules` from httyd-bots-master/Cloudjumper 
 
 2. Modify the config.json to your needs
 
@@ -29,3 +29,15 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 4. `python3 -m cloudjumper`
 
 Cloudjumper should now be running. 
+
+#######Thornado
+
+1. Create a new folder for Thornado (name it whatever you'd like). Copy `config.json` from httyd-bots-master/Thornado
+
+2. Modify the config.json to your needs
+
+3. `cd` to the new Thornado folder
+
+4. `python3 -m thornado`
+
+Thornado should now be running. 
