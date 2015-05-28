@@ -8,7 +8,7 @@ The bots require python3 and a terminal or command prompt to operate.
 ####Installing Homebrew
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-#####Installing python3 with Homebrew
+####Installing python3 with Homebrew
 `brew install python3`
 
 #####Installing and Running the bots
