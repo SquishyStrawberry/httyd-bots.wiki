@@ -1,4 +1,4 @@
-# cloudjumper Commands  
+# Cloudjumper Commands  
 
 These are the commands that Cloudjumper can use, but these are not its methods.
 For its methods, look in the docstrings.
