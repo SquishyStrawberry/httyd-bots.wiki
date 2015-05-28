@@ -38,6 +38,7 @@ Shows Cloudjumper's stomach, meaning all the people that have been eaten.
 Attacks a person, who does not need to be connected.
 
 ### Whitelisted
+The user must be whitelisted in order to use these commands.
 
 #### Cloudjumper! learn (trigger) -> (response)
 
