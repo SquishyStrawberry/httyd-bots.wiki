@@ -30,7 +30,7 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 
 Cloudjumper should now be running. 
 
-#######Thornado
+######Thornado
 
 1. Create a new folder for Thornado (name it whatever you'd like). Copy `config.json` from httyd-bots-master/Thornado
 
