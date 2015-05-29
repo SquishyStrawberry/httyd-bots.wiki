@@ -9,6 +9,7 @@ Methods that can only be used in the channel, and not in private messages.
 These methods assume that the bot's nick is Cloudjumper, but it could very well be anything else.
 
 ### Global  
+An user doesn't need any special flags to use these commands.
 
 #### Cloudjumper! roll (dice)  
 
@@ -37,6 +38,16 @@ Shows Cloudjumper's stomach, meaning all the people that have been eaten.
 
 Attacks a person, who does not need to be connected.
 
+#### Cloudjumper! play (move)
+
+Plays a round of RockPaperScissors against Cloudjumper.
+Cloudjumper's move is, obviously, randomly chosen.
+The move must be Rock, Paper, or Scissors. (case-insensitive)
+
+#### Cloudjumper! modules
+
+Lists the modules currently running.
+
 ### Whitelisted
 The user must be whitelisted in order to use these commands.
 
@@ -49,7 +60,41 @@ Learns (trigger), saying (response) every time (trigger) is in a message.
 Forgets (trigger), meaning it won't respond with its (response) anymore.
 
 ### Admin
+The user must be an admin in order to use these commands.
 
 #### Cloudjumper! terminate
 
 Stops the bot.
+
+## Private Messages.
+These messages can be executed by doing `/msg Cloudjumper (command) (args)`
+
+### Global
+The user does not need any special permissions to use these commands.
+
+#### list_commands
+
+Lists the commands learned by doing `Cloudjumper! learn (trigger) -> (response)`
+
+### Admin
+The user must be an admin in order to use these commands.
+
+#### add_flag (user) (flag)
+
+Adds the flag (flag) to (user)'s flags.
+This is how you add whitelist, admin, etc...
+
+#### remove_flag (user) (flag)
+
+Removes the flag (flag) from (user)'s flags.
+This is how you remove said flags.
+
+#### list_flags (user)
+
+Lists the flags that (user) owns.
+
+#### purge_commands
+
+#### move_channel
+
+#### reload_config
