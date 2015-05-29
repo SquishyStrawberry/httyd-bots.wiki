@@ -14,7 +14,7 @@ The bots require python3 and a terminal or command prompt to operate.
 #####Installing and Running the bots
 Once the httyd-bots-master.zip is extracted and the folder is placed in your desired directory,
 
-1. `cd` to the httyd-bots-master folder
+1. `cd <path to httyd-bots-master>`
 
 2. `sh install_all.sh`
 
@@ -24,7 +24,7 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 
 2. Modify the config.json to your needs
 
-3. `cd` to the new Cloudjumper folder
+3. `cd <path to new Cloudjumper folder>`
 
 4. `python3 -m cloudjumper`
 
@@ -36,7 +36,7 @@ Cloudjumper should now be running.
 
 2. Modify the config.json to your needs
 
-3. `cd` to the new Thornado folder
+3. `cd <path to new Thornado folder`Ω
 
 4. `python3 -m thornado`
 
