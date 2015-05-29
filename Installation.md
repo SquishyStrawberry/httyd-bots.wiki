@@ -22,7 +22,7 @@ Once the httyd-bots-master.zip is extracted and the folder is placed in your des
 
 1. Create a new folder for Cloudjumper (name it whatever you'd like). Copy `config.json` and `standard_modules` from httyd-bots-master/Cloudjumper 
 
-2. Modify the config.json to your needs
+2. Modify `config.json` to taste
 
 3. `cd <path to new Cloudjumper folder>`
 
@@ -34,7 +34,7 @@ Cloudjumper should now be running.
 
 1. Create a new folder for Thornado (name it whatever you'd like). Copy `config.json` from httyd-bots-master/Thornado
 
-2. Modify the config.json to your needs
+2. Modify `config.json` to taste
 
 3. `cd <path to new Thornado folder`
 
