@@ -36,7 +36,7 @@ Cloudjumper should now be running.
 
 2. Modify the config.json to your needs
 
-3. `cd <path to new Thornado folder`Ω
+3. `cd <path to new Thornado folder`
 
 4. `python3 -m thornado`
 
