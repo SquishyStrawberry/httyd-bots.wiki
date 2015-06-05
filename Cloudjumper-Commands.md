@@ -95,6 +95,13 @@ Lists the flags that (user) owns.
 
 #### purge_commands
 
-#### move_channel
+Removes all the commands that Cloudjumper has learned.
+
+#### move_channel (channel)
+
+Makes Cloudjumper leave the current channel he's in and go to (channel).
 
 #### reload_config
+
+Reloads the config, with feedback in chat.
+
