@@ -1,6 +1,6 @@
-#Installation
+#Installation _(Mac OSX and Linux)_
 The bots require python3 and a terminal or command prompt to operate.
-The installation methods described here work on most unix-like machines.
+The installation methods described here work on most unix-like machines. 
 For Windows, and other operating systems, you're on your own.
 
 ##Homebrew
